@@ -22,6 +22,9 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules">
 
+        <!-- The phone's Settings → Updates updates C9 from this repository's releases. -->
+        <meta-data android:name="nine.update.repo" android:value="NineTailsFlip/c9" />
+
         <!-- CalendarActivity and ContactsActivity each need their own explicit taskAffinity.
              Without it, both default to the package's own affinity (they're in the same APK per
              §2), so Android's launcher can resolve either home-screen icon to whichever task with

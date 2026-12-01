@@ -1,5 +1,5 @@
 # Tests, lint and a debug APK on every push and pull request; on a tag v<versionName>, a signed
-# release on GitHub that the app's updater offers to everyone who has it installed. The steps are
+# release on GitHub, which the phone's Settings → Updates offers. The steps are
 # shared by all NineTailsFlip apps: https://github.com/NineTailsFlip/.github/blob/main/.github/workflows/android.yml
 name: Build
 

@@ -7,7 +7,7 @@ The phone's calendars and contacts, as two launcher entries, for Android phones 
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
 C9 is [NineTailsFlip](https://github.com/NineTailsFlip)'s fork of C9 from Timo Furrer's
-[Nine suite](https://nine.furrer.life). It keeps upstream's look — one column of plain text on black, a numbered `*` menu, a hint bar — and adds updates from GitHub and the look chosen in the phone's first-time setup.
+[Nine suite](https://nine.furrer.life). It keeps upstream's look — one column of plain text on black, a numbered `*` menu, a hint bar — and adds the look chosen in the phone's first-time setup.
 
 ## Features
 
@@ -21,14 +21,13 @@ C9 is [NineTailsFlip](https://github.com/NineTailsFlip)'s fork of C9 from Timo F
 - Favorites, groups and accounts; create, edit, delete; call a contact with the Call key.
 
 **Ours**
-- Updates from GitHub Releases.
 - The font and hint bar chosen in the phone's first-time setup.
 
 ## Installation
 
 Download the APK from [Releases](https://github.com/NineTailsFlip/c9/releases/latest) and
-install it. After that C9 checks for a new release once a day and offers it; Android asks
-you to confirm each update. Settings → Updates turns the check off or runs it now.
+install it. After that, updates come through the phone's Settings → Updates, which updates
+every Nine app from GitHub Releases; C9 doesn't check for updates itself.
 
 Our builds are `io.github.ninetailsflip.c9`, so they install next to the official C9
 (`life.furrer.c9`) instead of replacing it.
@@ -84,7 +83,7 @@ Releases are built by GitHub Actions from a `v<versionName>` tag — see
 | Path | What's there |
 |---|---|
 | `app/` | C9 itself (Kotlin package `life.furrer.c9`, kept from upstream so its changes merge cleanly) |
-| `nine-core/` | Git submodule: [nine-core](https://github.com/NineTailsFlip/nine-core) — the Nine suite's shared `core/` and `contacts/`, plus our `update/` |
+| `nine-core/` | Git submodule: [nine-core](https://github.com/NineTailsFlip/nine-core) — the Nine suite's shared `core/` and `contacts/`, plus our `update/` (the setup's look) |
 | `scripts/` | `sync-upstream.sh`, `run.sh` |
 
 ## Staying in sync with upstream
